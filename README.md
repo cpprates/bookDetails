@@ -24,3 +24,7 @@ query bookDetails {
     }
 }
 ```
+
+## Reference
+
+[GraphQL Java with Spring](https://www.graphql-java.com/tutorials/getting-started-with-spring-boot/)
